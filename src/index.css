@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --club-primary: #22c55e;
+  --club-secondary: #0ea5e9;
+  --club-accent: #f59e0b;
+  color-scheme: dark;
+  font-family: 'Space Grotesk', sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.06), transparent 24%),
+    radial-gradient(circle at 20% 20%, rgba(34, 197, 94, 0.06), transparent 20%),
+    linear-gradient(180deg, #06100f, #091312 42%, #071111 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.06), transparent 24%),
+    radial-gradient(circle at 20% 20%, rgba(34, 197, 94, 0.06), transparent 20%),
+    linear-gradient(180deg, #06100f, #091312 42%, #071111 100%);
+  color: #f3f5f4;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 50% 100%, rgba(40, 180, 110, 0.08), transparent 30%),
+    radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.03), transparent 22%);
+  content: '';
+  pointer-events: none;
+}
+
+body::after {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 18%);
+  opacity: 0.6;
+  content: '';
+  pointer-events: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-3xl border border-white/10 shadow-glow backdrop-blur-xl;
+    background: rgba(10, 21, 20, 0.88);
+  }
+
+  .panel-sheen {
+    @apply relative overflow-hidden;
+  }
+
+  .panel-sheen::after {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      115deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.025) 32%,
+      transparent 62%
+    );
+    content: '';
+    pointer-events: none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .safe-bottom {
+    padding-bottom: calc(1rem + env(safe-area-inset-bottom));
+  }
+}
