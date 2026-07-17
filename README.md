@@ -1,46 +1,82 @@
-﻿# Arena do Mestre
+# Arena do Mestre
 
-> Simulador web de futebol manager com clubes brasileiros.
+Manager de futebol com clubes brasileiros, escalação tática, partidas, mercado, finanças, calendário, notícias e save local.
 
-## Sobre o projeto
+## Requisitos
 
-Jogo web de gerenciamento de futebol no estilo manager, focado em clubes brasileiros. O jogador escolhe tecnico e clube, monta elenco, define escalacao com drag-and-drop, ajusta tatica, compra e vende atletas, acompanha financas e assiste simulacao de partidas em tempo real. Save completo no navegador com exportacao e importacao JSON.
+- Node.js compatível com Vite 8
+- npm
 
-## Funcionalidades principais
+## Funcionalidades
 
-- Nova carreira com escolha de tecnico e clube brasileiro
-- Escalacao tatica com drag-and-drop (DnD Kit)
-- Simulacao de partidas em tempo real com cronologia
-- Mercado de transferencias, financas e calendario
-- Noticias dinamicas e galeria interna
-- Save local, exportacao/importacao JSON e autosave
-- Interface responsiva com React 19 e Tailwind CSS
+- Criação de carreira
+- Elenco e tática drag-and-drop
+- Simulação de partidas
+- Transferências e finanças
+- Calendário/notícias
+- Save, exportação e importação
 
-## Tecnologias utilizadas
+## Tecnologias
 
 - React 19
-- Vite
 - TypeScript
-- Tailwind CSS
+- Vite 8
 - Zustand
+- React Router 7
 - DnD Kit
-- React Router
+- Tailwind CSS
 - Web Audio API
 
-## Como executar
+## Instalação
 
-npm install; npm run dev
+```bash
+npm install
+```
 
-## Deploy / Demonstracao
+## Scripts disponíveis
 
-npm run build - publish dist/ no Netlify.
+- `npm run dev`
+- `npm run build`
+- `npm run lint`
+- `npm run preview`
+- `npm run check`
 
-## Repositorio
+Execute somente os scripts listados acima; eles foram conferidos no `package.json`.
 
-[github.com/thomasrangelbugs/arena-do-mestre](https://github.com/thomasrangelbugs/arena-do-mestre)
+## Estrutura principal
 
-## Autor
+- `src/components — interface`
+- `src/screens — telas`
+- `src/store — estado/save`
+- `src/types — contratos`
+- `public/ — imagens e áudio`
+- `dist/ — saída de build`
 
-**Thomas Rangel Bugs**
+## Como usar
 
-Desenvolvido para portfolio, estudo e pratica de desenvolvimento web/mobile.
+- Execute `npm run dev`.
+- Crie uma carreira, escolha técnico/clube e gerencie a temporada.
+- Exporte o save antes de limpar dados locais.
+
+## Dados e persistência
+
+- A carreira usa armazenamento local e permite exportar/importar JSON.
+- Importe apenas saves de origem confiável.
+
+## Testes e validação
+
+- `npm run check` executa lint e build.
+- Não há script de teste unitário no `package.json`.
+
+## Publicação
+
+- O `netlify.toml` executa `npm run build`, publica `dist` e redireciona rotas SPA para `index.html`.
+
+## Limitações
+
+- Dados esportivos são internos ao jogo.
+- Save local não é sincronizado entre dispositivos.
+
+## Repositório
+
+[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
