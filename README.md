@@ -1,4 +1,4 @@
-# Arena do Mestre
+﻿# Arena do Mestre
 
 Manager de futebol com clubes brasileiros, escalação tática, partidas, mercado, finanças, calendário, notícias e save local.
 
@@ -79,4 +79,8 @@ Execute somente os scripts listados acima; eles foram conferidos no `package.jso
 
 ## Repositório
 
-[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
+[thomasrangelbugs/arena-do-mestre](https://github.com/thomasrangelbugs/arena-do-mestre)
+
+## Autor
+
+**Thomas Rangel Bugs** — [github.com/thomasrangelbugs](https://github.com/thomasrangelbugs)
